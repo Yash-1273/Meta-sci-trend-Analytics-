@@ -1,0 +1,11 @@
+streamlit
+polars
+beautifulsoup4
+requests
+arxiv
+plotly
+scikit-learn
+wordcloud
+matplotlib
+pandas
+textblob
